@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "43c981af3fd757a2",
+        "id": "01b3bd607c2cb361",
         "type": "tabs",
         "children": [
           {
-            "id": "c217b2583553530c",
+            "id": "a128c841218b88eb",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "그래프 뷰"
+              "type": "markdown",
+              "state": {
+                "file": "02-concepts/알고리즘공부/알고리즘공부 - 핵심 개념 지도 MOC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "알고리즘공부 - 핵심 개념 지도 MOC"
             }
           }
         ]
@@ -165,17 +169,16 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -190,19 +193,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c217b2583553530c",
+  "active": "a128c841218b88eb",
   "lastOpenFiles": [
+    "04-problems/유연근무제.md",
+    "02-concepts/알고리즘공부/알고리즘공부 - 핵심 개념 지도 MOC.md",
+    "04-problems/노란 신호등.md",
+    "05-projects/(텐서프로그래밍 IC-PBL) 음주 측정 YOLO.md",
+    "05-projects/프로젝트 트래커.base",
+    "README.md",
+    "무제.canvas",
+    "2026-06-01.md",
     "_templates/문제풀이.md",
     "2026-05-31.md",
     "05-projects/프로젝트 폴더 사용법.md",
-    "05-projects/프로젝트 트래커.base",
-    "05-projects/(텐서프로그래밍 IC-PBL) 음주 측정 YOLO.md",
-    "05-projects/(텐서프로그래밍 IC-PBL) 음주 측정 YOLO.md",
     "_templates/프로젝트.md",
     "02-concepts/인공지능수학/인공지능수학 - 핵심 개념 지도 MOC.md",
-    "02-concepts/알고리즘공부/알고리즘공부 - 핵심 개념 지도 MOC.md",
     "04-problems/택배상자 꺼내기.md",
-    "README.md",
     "04-problems/전화번호 목록.md",
     "04-problems/최고의 집합.md",
     "04-problems/완주하지 못한 선수.md",
@@ -219,8 +225,6 @@
     "02-concepts/알고리즘공부/Stack.md",
     "03-snippets/이진탐색 템플릿.md",
     "01-languages/Python.md",
-    "02-concepts/자료구조와알고리즘/균형이진탐색트리란.md",
-    "02-concepts/자료구조와알고리즘/자료구조와 알고리즘 - 핵심 개념 지도 MOC.md",
     "02-concepts/알고리즘공부",
     "Pasted image 20260531122130.png",
     "Pasted image 20260531122057.png",
@@ -233,7 +237,6 @@
     "99-archive/_old_삭제해도됨/old_50-zettelkasten/permanent/인공지능수학",
     "99-archive/_old_삭제해도됨/old_50-zettelkasten/permanent",
     "무제 2.canvas",
-    "무제 1.canvas",
-    "무제.canvas"
+    "무제 1.canvas"
   ]
 }
