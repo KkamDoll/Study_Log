@@ -44,9 +44,6 @@
 ---
 
 ## 📊 최근 작업 (Dataview)
-
-> ⚠️ 이 블록은 **Dataview 플러그인**이 켜져 있어야 보여요. (설정 → 커뮤니티 플러그인 → Dataview 설치)
-
 ### 최근 수정한 노트 10개
 ```dataview
 TABLE file.mtime AS "수정일", type AS "종류"

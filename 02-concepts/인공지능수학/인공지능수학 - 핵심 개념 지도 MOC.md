@@ -53,6 +53,6 @@ status: evergreen
 - PCA와 GMM 모두 잠재구조를 다루지만, PCA는 주성분 1개 / GMM은 K개 확률모델
 
 ## 🔗 연결
-- 허브: [[🏠 코딩 제2의 뇌]]
+- 허브: [[README]]
 - 구현으로 연결: [[딥러닝 텐서 - 핵심 개념 지도 MOC]]
 - 교재: Mathematics for Machine Learning (Deisenroth 외)
