@@ -1,0 +1,239 @@
+{
+  "main": {
+    "id": "cf32dfaab1a6b449",
+    "type": "split",
+    "children": [
+      {
+        "id": "43c981af3fd757a2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c217b2583553530c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "그래프 뷰"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5c903a168dd69eb5",
+    "type": "split",
+    "children": [
+      {
+        "id": "ad4fde722b90871c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e1521985411e242",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "e4d12bc0f65ea51a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "7de465fdb7cfa26e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d38931d9a16b8180",
+    "type": "split",
+    "children": [
+      {
+        "id": "2636f82425145f5e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "85e1c987ef498819",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "백링크"
+            }
+          },
+          {
+            "id": "a7647031b9274da9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "50-zettelkasten/permanent/인공지능수학/Design Matrix와 정규방정식.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Design Matrix와 정규방정식 의 나가는 링크"
+            }
+          },
+          {
+            "id": "b95d7cfef60bbe8e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "d9507d6fc5615a2c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "db1b4cdcb961662c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "개요"
+            }
+          },
+          {
+            "id": "51eb374264041fc6",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "c217b2583553530c",
+  "lastOpenFiles": [
+    "02-concepts/알고리즘공부/알고리즘공부 - 핵심 개념 지도 MOC.md",
+    "04-problems/전화번호 목록.md",
+    "04-problems/최고의 집합.md",
+    "04-problems/완주하지 못한 선수.md",
+    "04-problems/하노이의 탑.md",
+    "02-concepts/알고리즘공부/재귀 함수.md",
+    "02-concepts/알고리즘공부/Hash.md",
+    "04-problems/올바른 괄호.md",
+    "04-problems/폰켓몬.md",
+    "02-concepts/알고리즘공부/Queue.md",
+    "Pasted image 20260531121947.png",
+    "Pasted image 20260531121650.png",
+    "_templates/스니펫.md",
+    "02-concepts/딥러닝-텐서/딥러닝 텐서 - 핵심 개념 지도 MOC.md",
+    "02-concepts/알고리즘공부/Stack.md",
+    "03-snippets/이진탐색 템플릿.md",
+    "02-concepts/인공지능수학/인공지능수학 - 핵심 개념 지도 MOC.md",
+    "🏠 코딩 제2의 뇌.md",
+    "01-languages/Python.md",
+    "02-concepts/자료구조와알고리즘/균형이진탐색트리란.md",
+    "02-concepts/자료구조와알고리즘/자료구조와 알고리즘 - 핵심 개념 지도 MOC.md",
+    "02-concepts/알고리즘공부/Priority Queue (우선순위 큐).md",
+    "02-concepts/인공지능수학/오버피팅과 일반화.md",
+    "02-concepts/알고리즘공부",
+    "02-concepts/무제.md",
+    "Pasted image 20260531122130.png",
+    "Pasted image 20260531122057.png",
+    "02-concepts/자료구조와알고리즘/무제.md",
+    "02-concepts/자료구조와알고리즘/Quick Sort.md",
+    "02-concepts/자료구조와알고리즘/정렬 알고리즘 비교표.md",
+    "02-concepts/자료구조와알고리즘/분할정복 패러다임.md",
+    "05-projects/프로젝트 트래커.base",
+    "99-archive/_old_삭제해도됨/무제.base",
+    "_templates",
+    "99-archive/_old_삭제해도됨/old_templates",
+    "99-archive/_old_삭제해도됨/old_70-books",
+    "99-archive/_old_삭제해도됨/old_60-journal",
+    "99-archive/_old_삭제해도됨/old_40-archive",
+    "99-archive/_old_삭제해도됨/old_50-zettelkasten/permanent/인공지능수학",
+    "99-archive/_old_삭제해도됨/old_50-zettelkasten/permanent",
+    "무제 2.canvas",
+    "무제 1.canvas",
+    "무제.canvas"
+  ]
+}

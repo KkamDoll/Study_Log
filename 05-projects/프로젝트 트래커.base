@@ -1,0 +1,13 @@
+filters:
+  and:
+    - type == "project"
+views:
+  - type: table
+    name: 프로젝트
+    order:
+      - file.name
+      - status
+      - stack
+    sort:
+      - property: status
+        direction: ASC
